@@ -4,6 +4,21 @@
 
 This project is a Discord clone website created using Next.js 13 with a wide range of features and technologies to provide users with a robust chat and communication platform. It offers real-time messaging, multimedia support, voice and video calls, member management, server customization, and more.
 
+### ⚠️ Important Notice  
+
+This project was originally built with **Next.js 13** and an older version of **Clerk**.  
+
+If you are setting up this project today, please update to the **latest stable versions**:  
+
+- **Next.js** → `^15.x` (or the latest release)  
+- **Clerk** → `^5.x` (or the latest release)  
+
+Upgrading ensures compatibility with new features, improved performance, and long-term support.  
+
+Refer to the official guides for upgrade instructions:  
+- [Next.js Upgrade Guide](https://nextjs.org/docs/app/building-your-application/upgrading)  
+- [Clerk Upgrade Guide](https://clerk.com/docs/upgrade)  
+
 ## Features
 
 ### Real-time Messaging
@@ -151,4 +166,6 @@ Created by [@impruthvi](https://impruthvi.netlify.app/) if you have any question
 ## Support
 
 If you find this project helpful or interesting, please consider giving it a ⭐️ on GitHub!
+
+
    
